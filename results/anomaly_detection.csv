@@ -1,0 +1,4 @@
+detector,precision,recall,F1,spike_events_found,shift_events_found,drift_events_found,flagged_hours_per_week_without_faults
+residual,0.454,0.557,0.5,0.84,0.94,0.94,5.715
+isolation_forest,0.423,0.5,0.458,0.9,0.95,0.92,6.386
+rolling_zscore,0.324,0.314,0.319,0.39,0.86,0.91,10.912
