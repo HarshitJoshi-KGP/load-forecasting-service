@@ -1,5 +1,8 @@
 # Load Forecasting Service
 
+[![tests](https://github.com/HarshitJoshi-KGP/load-forecasting-service/actions/workflows/tests.yml/badge.svg)](https://github.com/HarshitJoshi-KGP/load-forecasting-service/actions/workflows/tests.yml)
+[![Live demo](https://img.shields.io/badge/demo-Streamlit-ff4b4b.svg)](https://5bdreipygmv86k8dutcauw.streamlit.app/)
+
 Forecasts hourly electricity demand and flags unusual hours, with a REST API and a dashboard.
 Built on 16 years of real load from PJM East, a grid region in the eastern US.
 
